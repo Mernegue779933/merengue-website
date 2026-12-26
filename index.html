@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="MERENGUE - HALA MADRID. تحليل وآراء عن ريال مدريد. كرة القدم تجمعنا والاحترام هو الأساس.">
+
+  <title>MERENGUE | HALA MADRID</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      min-height: 100vh;
+      color: white;
+
+      /* ضع صورة الخلفية باسم background.jpg */
+      background:
+        linear-gradient(
+          rgba(5, 7, 13, 0.78),
+          rgba(5, 7, 13, 0.88)
+        ),
+        url("background.jpg") center center / cover fixed;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px 15px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 700px;
+      text-align: center;
+      padding: 40px 25px;
+      background: rgba(10, 12, 20, 0.82);
+      border: 1px solid rgba(212, 175, 110, 0.5);
+      border-radius: 25px;
+      box-shadow: 0 15px 50px rgba(0,0,0,0.5);
+      backdrop-filter: blur(8px);
+    }
+
+    .flags {
+      font-size: 30px;
+      margin-bottom: 20px;
+      letter-spacing: 8px;
+    }
+
+    .brand {
+      font-size: clamp(42px, 9vw, 65px);
+      font-weight: 900;
+      letter-spacing: 3px;
+      direction: ltr;
+      color: #ffffff;
+      text-shadow: 0 3px 20px rgba(255,255,255,0.2);
+    }
+
+    .motto {
+      direction: ltr;
+      font-size: 25px;
+      color: #d4af6e;
+      font-weight: bold;
+      letter-spacing: 4px;
+      margin: 12px 0 30px;
+    }
+
+    .intro {
+      font-size: 21px;
+      font-weight: bold;
+      margin-bottom: 18px;
+      line-height: 1.8;
+    }
+
+    .description {
+      color: #d5d5d5;
+      font-size: 16px;
+      line-height: 2;
+      margin-bottom: 15px;
+    }
+
+    .respect {
+      color: #d4af6e;
+      font-size: 18px;
+      font-weight: bold;
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    .social-title {
+      font-size: 19px;
+      margin: 25px 0 20px;
+    }
+
+    .social-links {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      max-width: 500px;
+      margin: 0 auto 30px;
+    }
+
+    .social-links a {
+      display: block;
+      text-decoration: none;
+      color: white;
+      padding: 16px 10px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.18);
+      font-size: 17px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .social-links a:hover {
+      background: rgba(212,175,110,0.2);
+      border-color: #d4af6e;
+      transform: translateY(-4px);
+    }
+
+    .contact {
+      border-top: 1px solid rgba(255,255,255,0.2);
+      padding-top: 25px;
+      margin-top: 10px;
+    }
+
+    .contact h3 {
+      color: #d4af6e;
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      margin: 15px 0;
+      color: #ddd;
+      font-size: 15px;
+      overflow-wrap: anywhere;
+    }
+
+    .contact a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      color: #d4af6e;
+    }
+
+    footer {
+      margin-top: 30px;
+      color: #999;
+      font-size: 12px;
+      letter-spacing: 1px;
+      direction: ltr;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 35px 17px;
+      }
+
+      .social-links {
+        grid-template-columns: 1fr;
+      }
+
+      .intro {
+        font-size: 18px;
+      }
+
+      .description {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- Country flags -->
+    <div class="flags">
+      🇸🇾 🇩🇪
+    </div>
+
+    <!-- Brand -->
+    <h1 class="brand">MERENGUE</h1>
+
+    <div class="motto">
+      HALA MADRID
+    </div>
+
+    <!-- Introduction -->
+    <h2 class="intro">
+      تحليل وآراء عن ريال مدريد ⚽
+    </h2>
+
+    <p class="description">
+      أهلاً وسهلاً بالجميع!
+      <br>
+      هنا نشارك أخبار ريال مدريد، التحليلات والآراء،
+      ونفتح المجال للنقاش وتبادل وجهات النظر.
+    </p>
+
+    <p class="respect">
+      كرة القدم تجمعنا، والاحترام هو الأساس. 🤝
+      <br>
+      قد نختلف في الرأي، لكن يبقى الاحترام متبادلاً بين الجميع.
+    </p>
+
+    <!-- Social Media -->
+    <h3 class="social-title">
+      تابع MERENGUE على منصات التواصل
+    </h3>
+
+    <div class="social-links">
+
+      <a
+        href="https://www.instagram.com/merengue9977?avpt=NnJleWd3eWlkZnRs&amp;utm_source=qr"
+        target="_blank"
+        rel="noopener noreferrer">
+        📸 Instagram
+      </a>
+
+      <a
+        href="https://www.facebook.com/share/1EBUveBeTz/?mibextid=wwXIfr"
+        target="_blank"
+        rel="noopener noreferrer">
+        f Facebook
+      </a>
+
+      <a
+        href="https://www.tiktok.com/@royal.madrid.zone?_r=1&amp;_t=ZG-9CYq7bAOehT"
+        target="_blank"
+        rel="noopener noreferrer">
+        ♪ TikTok
+      </a>
+
+      <a
+        href="https://youtube.com/@royalmadridzone?si=9y3qzj3AAmYLRisd"
+        target="_blank"
+        rel="noopener noreferrer">
+        ▶ YouTube
+      </a>
+
+    </div>
+
+    <!-- Contact Information -->
+    <section class="contact">
+
+      <h3>للتواصل والتعاون</h3>
+
+      <p>
+        ✉️
+        <a href="mailto:merengue997733@gmail.com">
+          merengue997733@gmail.com
+        </a>
+      </p>
+
+      <p>
+        📱
+        <a href="tel:+4915737055155" dir="ltr">
+          +49 1573 7055155
+        </a>
+      </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      MERENGUE • HALA MADRID • RESPECT ALWAYS
+    </footer>
+
+  </main>
+
+</body>
+</html>
