@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -20,27 +21,35 @@
       min-height: 100vh;
       color: white;
 
-      /* ضع صورة الخلفية باسم background.jpg */
+      /* Center the entire content */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      /* Background image - unchanged */
       background-image:
         linear-gradient(
-            rgba(8,15,27,0.20),
-            rgba(8,15,27,0.45)
+          rgba(8,15,27,0.20),
+          rgba(8,15,27,0.45)
         ),
         url("background.png.PNG");
 
-    background-size: auto 300%;
-    background-position: center top;
-    background-repeat: repeat-x;
-}
+      background-size: auto 300%;
+      background-position: center top;
+      background-repeat: repeat-x;
+    }
 
     .container {
       width: 100%;
       max-width: 700px;
+      margin: 30px auto;
       text-align: center;
       padding: 40px 25px;
+
       background: rgba(10, 12, 20, 0.82);
       border: 1px solid rgba(212, 175, 110, 0.5);
       border-radius: 25px;
+
       box-shadow: 0 15px 50px rgba(0,0,0,0.5);
       backdrop-filter: blur(8px);
     }
@@ -110,8 +119,10 @@
       color: white;
       padding: 16px 10px;
       border-radius: 12px;
+
       background: rgba(255,255,255,0.09);
       border: 1px solid rgba(255,255,255,0.18);
+
       font-size: 17px;
       font-weight: bold;
       transition: 0.3s;
@@ -158,9 +169,16 @@
       direction: ltr;
     }
 
+    /* Mobile responsive design */
     @media (max-width: 480px) {
+      body {
+        align-items: center;
+      }
+
       .container {
         padding: 35px 17px;
+        margin: 20px 12px;
+        width: calc(100% - 24px);
       }
 
       .social-links {
@@ -230,7 +248,7 @@
         href="https://www.facebook.com/share/1EBUveBeTz/?mibextid=wwXIfr"
         target="_blank"
         rel="noopener noreferrer">
-        f Facebook
+        Facebook
       </a>
 
       <a
